@@ -1,0 +1,31 @@
+name: Idea for a tool
+description: Tell us about a problem that a small tool could solve
+title: "Idea: "
+labels: [idea]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What annoys you?
+      description: When does it happen, and how often? Please leave out private data.
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: What do you do today?
+      description: Tools you tried, workarounds, or nothing at all
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where should it run?
+      multiple: true
+      options: [Linux, Windows, macOS, Browser, Phone, Terminal, Does not matter]
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Would you like to help?
+      options:
+        - label: I would test it
+        - label: I would help to build it
+        - label: I already have something and would like to contribute it

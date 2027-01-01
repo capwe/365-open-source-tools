@@ -1,0 +1,23 @@
+[
+  {
+    "day": 1,
+    "name": "tmp-viewer",
+    "summary": "See what fills your disk, then look inside. A fast, read-only map of your files with full-text search you can watch.",
+    "kind": "Linux desktop app",
+    "repo": "https://github.com/capwe/tmp-viewer",
+    "license": "AGPL-3.0-or-later",
+    "status": "building",
+    "images": {
+      "search.webp": "Full-text search lights up the map: every light is a thread at work",
+      "viewer.webp": "A JSON file squeezed into one line, made readable"
+    },
+    "de": {
+      "summary": "Zeigt, was Ihre Festplatte füllt, und schaut gleich hinein. Eine schnelle Karte Ihrer Dateien, die nur liest, mit einer Volltextsuche zum Zusehen.",
+      "kind": "Desktop-Programm für Linux",
+      "images": {
+        "search.webp": "Die Volltextsuche lässt die Karte aufleuchten: Jedes Licht ist ein Thread bei der Arbeit",
+        "viewer.webp": "Eine JSON-Datei in einer einzigen Zeile, lesbar gemacht"
+      }
+    }
+  }
+]
