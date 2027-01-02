@@ -78,7 +78,7 @@ Most of these tools are built with **[OpenClaw Broker](https://openclaw.broker)*
 
 OpenClaw Broker and the VibeyHub collective work together: a share of OpenClaw Broker's revenue is meant to go to the collective, so that developers get paid. How much and from when will be published here once it is settled.
 
-To be open about it: both were started by the same person, who runs VibeyHub privately, with support from the agency Capelloweb. You never need OpenClaw Broker to use a tool.
+To be open about it: both were started by the same person, who runs VibeyHub privately. You never need OpenClaw Broker to use a tool.
 
 ## How we work
 
