@@ -36,7 +36,7 @@ Das hält Server und Testgeräte am Laufen, bezahlt Fehlerbehebung und Sicherhei
 
 Die meisten Werkzeuge entstehen mit **[OpenClaw Broker](https://openclaw.broker)**, einer Plattform für die Arbeit mit KI-Kollegen. OpenClaw Broker und das Kollektiv VibeyHub arbeiten zusammen: Ein Teil des Umsatzes von OpenClaw Broker soll in das Kollektiv fließen, damit Entwickler bezahlt werden. Wie viel und ab wann, steht hier, sobald es feststeht.
 
-Damit es klar ist: Hinter beiden steht dieselbe Person. VibeyHub betreibe ich privat, unterstützt von der Agentur Capelloweb. Für kein Werkzeug brauchst du OpenClaw Broker.
+Damit es klar ist: Hinter beiden steht dieselbe Person. VibeyHub betreibe ich privat. Für kein Werkzeug brauchst du OpenClaw Broker.
 
 ## Lizenz und Zusammenarbeit
 

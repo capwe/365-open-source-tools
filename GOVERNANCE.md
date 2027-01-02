@@ -17,7 +17,7 @@ These are the rules of the collective behind 365 Open Source Tools. They are sho
 | **Maintainer** | contributors who look after a tool over time and are invited by the other maintainers | what goes into that tool |
 | **Founder** | [capwe](https://github.com/capwe) | the calendar, and everything that is not settled otherwise |
 
-The collective is run by the founder as a private person, with support from the agency Capelloweb.
+The collective is run by the founder as a private person.
 
 While the project is young, the founder has the last word. We look for agreement first, and decisions are explained in public. As more maintainers join, responsibility is handed over step by step, by [changing these rules](#changing-these-rules).
 
